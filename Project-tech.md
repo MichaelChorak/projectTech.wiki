@@ -8,7 +8,7 @@ Registreer op ***** en vindt DE match om mee af te spreken voor een paar rondes 
 
 Zoek op tijdsduur, spelers, locatie, datum, spel en nog meer. 
 
-
+**Features**
 Eerst moeten we ideeën genereren en dat doen we met job stories.
 
 
