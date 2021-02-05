@@ -8,10 +8,22 @@ Registreer op ***** en vindt DE match om mee af te spreken voor een paar rondes 
 
 Zoek op tijdsduur, spelers, locatie, datum, spel en nog meer. 
 
-**Features**
+**Target audience.**
 
+
+**Features**
 Eerst moeten we ideeën genereren en dat doen we met job stories.
 
 
 Job Story 1: 
+
+Job story 2:
+
+Job story 3:
+
+Job story 4:
+
+Job story 5:
+
+**Requirements lists**
 
