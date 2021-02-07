@@ -43,4 +43,6 @@ Wanneer ik op de app zit en een match hebt gevonden zou ik ook graag de mogelijk
 ### Napkin first stage wireframes (May be changed in the future)
 
 ![register matching app](https://github.com/MichaelChorak/projectTech/blob/main/images/Register.png)
-![register matching app](https://github.com/MichaelChorak/projectTech/blob/main/images/Register.png)
+![login matching app](https://github.com/MichaelChorak/projectTech/blob/main/images/login.png)
+![profile matching app](https://github.com/MichaelChorak/projectTech/blob/main/images/profile.png)
+![search matching app](https://github.com/MichaelChorak/projectTech/blob/main/images/searching.png)
