@@ -33,3 +33,8 @@ Wanneer ik op de app zit en een match hebt gevonden zou ik ook graag de mogelijk
 
 **Requirements lists**
 
+- Registratie formulier gekoppeld aan een DB
+- Login form met userID check
+- Automatisch message system (push berichten)
+- Filter systeem om voorkeuren aan te passen
+- Block/delete users from matches. 
