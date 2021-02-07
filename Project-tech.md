@@ -38,3 +38,8 @@ Wanneer ik op de app zit en een match hebt gevonden zou ik ook graag de mogelijk
 - Automatisch message system (push berichten)
 - Filter systeem om voorkeuren aan te passen
 - Block/delete users from matches. 
+
+
+### Napkin first stage wireframes (May be changed in the future)
+
+
