@@ -72,3 +72,6 @@ Wanneer ik op de app zit en een match hebt gevonden zou ik ook graag de mogelijk
 ![login matching app](https://github.com/MichaelChorak/projectTech/blob/main/images/login.png)
 ![profile matching app](https://github.com/MichaelChorak/projectTech/blob/main/images/profile.png)
 ![search matching app](https://github.com/MichaelChorak/projectTech/blob/main/images/searching.png)
+
+
+## Researching multiple template engines
