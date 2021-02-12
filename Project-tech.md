@@ -1,4 +1,30 @@
 # Welcome to the projectTech wiki!
+## Project Tech
+
+Hello there - Welcome to my project tech _WIKI_!
+
+I'm **super excited** to have you along for the ride!
+
+For the second semester we had to choose a profiling project and i chose Project Tech
+
+For this project we are going to work with frond-end development, back-end development and a start a project with these above combined.
+
+This _README_ file is being created for the visitors to see how my project works.
+
+First i'll setup a TODO list for my self.
+
+### TODO:
+## before creating something
+* [ ] Create a repository for the whole project
+* [ ] Get in the flow with Github
+* [ ] Get used to work with the terminal
+* [ ] Learn how to write Markdown
+
+## While creating something
+* [ ] Make up a concept for a matching app
+* [ ] Create 5 job stories
+* [ ] Add a requirements list
+* [ ] Choose 1 job story to create
 
 1. Concept matching app
 
