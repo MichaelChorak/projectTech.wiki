@@ -3,3 +3,7 @@ Ik bouw hier voor een filtersysteem waardoor mensen gemakkelijker de perfecte ma
 
 ---
 
+## Inhoudsopgave
+
+1. wut
+2. echt?
