@@ -24,4 +24,11 @@ So basically it's a filter system.
 
 With Github it's very to install these files to your computer. I will show you the ways how to install this project.
 
-* Download the files from my github: [My git](https://github.com/MichaelChorak/projectTech)
+* Download the files from my github:  [Download here](https://github.com/MichaelChorak/projectTech)
+* Use the git clone command in any CLI to clone the files to your folders: git clone https://github.com/MichaelChorak/projectTech.git
+
+---
+
+## Features
+
+- [x] Add your information to a database to be found for other users
