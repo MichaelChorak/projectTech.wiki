@@ -31,5 +31,5 @@ With Github it's very to install these files to your computer. I will show you t
 
 ## Features
 
-- [] Add your information to a database to be found for other users
-- [] Use the filter system to find certain users
+- [ ] Add your information to a database to be found for other users
+- [ ] Use the filter system to find certain users
