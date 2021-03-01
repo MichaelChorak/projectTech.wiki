@@ -1,6 +1,6 @@
  ![Players connect bannert](https://github.com/MichaelChorak/projectTech/blob/main/images/projectTechBanner.jpg)
 
-_Players connect_ is een applicatie waar mensen hen ideale partner kunnen vinden om een bordspel mee te spelen.
+_Players connection_ is een applicatie waar mensen hen ideale partner kunnen vinden om een bordspel mee te spelen.
 Ik bouw hier voor een filtersysteem waardoor mensen gemakkelijker de perfecte match zullen vinden.
 
 ---
@@ -16,7 +16,7 @@ Ik bouw hier voor een filtersysteem waardoor mensen gemakkelijker de perfecte ma
 ---
 
 ## Core of concept
-The core concept of *Players Connect* exists out of a certain UX design made in HTML/CSS/JS where u can add information about you to let other uses fill out the search forms and find specific users. 
+The core concept of *Players Connection* exists out of a certain UX design made in HTML/CSS/JS where u can add information about you to let other uses fill out the search forms and find specific users. 
 
 So basically it's a filter system.
 
