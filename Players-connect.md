@@ -33,3 +33,7 @@ With Github it's very to install these files to your computer. I will show you t
 
 - [ ] Add your information to a database to be found for other users
 - [ ] Use the filter system to find certain users
+
+## Licenses
+
+This project is licensed under MIT License.
