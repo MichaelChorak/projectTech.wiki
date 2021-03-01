@@ -1,4 +1,4 @@
-#JavaScript and the browser
+# JavaScript and the browser
 
 ~ Without web browsers, there would be no JavaScript.
 Het computernetwerk is rond de jaren ’50 ontstaan en heeft een compleet nieuwe wereld geopend voor vele van ons. Door meerdere computers met elkaar te laten verbinden ontstaat de mogelijkheid om enorme hoeveelheid data heen en weer te sturen. In de jaren ’50 was dit nog lokaal en gebeurde dit door middel van kabels die je met meerdere computers verbond en zodoende informatie naar elkaar stuurde. Dit leverde toentertijd al mooie resultaten op, dus kwamen zij (de ontwikkelaars) met de visie om dit wereldwijd te kunnen doen voor geweldige resultaten…Dit is het internet.
