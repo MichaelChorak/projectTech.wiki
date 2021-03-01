@@ -3,7 +3,25 @@ Ik bouw hier voor een filtersysteem waardoor mensen gemakkelijker de perfecte ma
 
 ---
 
-## Inhoudsopgave
+### Inhoudsopgave
 
-* wut
-* echt?
+* Core of concept
+* How to install
+* Features
+* Sources
+* License
+
+---
+
+## Core of concept
+The core concept of *Players Connect* exists out of a certain UX design made in HTML/CSS/JS where u can add information about you to let other uses fill out the search forms and find specific users. 
+
+So basically it's a filter system.
+
+---
+
+## How to install
+
+With Github it's very to install these files to your computer. I will show you the ways how to install this project.
+
+* Download the files from my github: [My git](https://github.com/MichaelChorak/projectTech)
