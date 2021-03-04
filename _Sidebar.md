@@ -2,5 +2,8 @@
 
 **:page_with_curl: Research documents**
 * [HTTP Forms](https://github.com/MichaelChorak/projectTech/wiki/Front-end-~-HTTP-Forms)
+* [Handling Events](https://github.com/MichaelChorak/projectTech/wiki/Front-end-~-Handling-events)
+* [Javascript And The Browser](https://github.com/MichaelChorak/projectTech/wiki/Front-end-~-Javascript-and-the-browser)
+* [Document Object Model](https://github.com/MichaelChorak/projectTech/wiki/Front-end-~-The-Document-Object-Model)
 
 **Tools & more**
