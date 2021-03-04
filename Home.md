@@ -5,7 +5,7 @@ Ik bouw hier voor een filtersysteem waardoor mensen gemakkelijker de perfecte ma
 
 ---
 
-### Inhoudsopgave
+### Table of contents
 
 * Core of concept
 * How to install
