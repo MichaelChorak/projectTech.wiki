@@ -6,4 +6,6 @@
 * [Javascript And The Browser](https://github.com/MichaelChorak/projectTech/wiki/Front-end-~-Javascript-and-the-browser)
 * [Document Object Model](https://github.com/MichaelChorak/projectTech/wiki/Front-end-~-The-Document-Object-Model)
 
-**Development Tools**
+**:hammer: Development Tools**
+
+* [Linters & Formatters](https://github.com/MichaelChorak/projectTech/wiki/Linters-&-Formatters);
