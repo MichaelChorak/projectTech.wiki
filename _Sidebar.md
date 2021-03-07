@@ -16,3 +16,5 @@
 * [Job Stories](https://github.com/MichaelChorak/projectTech/wiki/Job-stories)
 * [Requirements List](https://github.com/MichaelChorak/projectTech/wiki/Job-stories)
 * [Wireframes](https://github.com/MichaelChorak/projectTech/wiki/Job-stories)
+
+**:sparkler: Code-plan**
