@@ -8,4 +8,4 @@
 
 **:hammer: Development Tools**
 
-* [Linters & Formatters](https://github.com/MichaelChorak/projectTech/wiki/Linters-&-Formatters);
+* [Linters & Formatters](https://github.com/MichaelChorak/projectTech/wiki/Linters-&-Formatters)
