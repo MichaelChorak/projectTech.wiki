@@ -1,4 +1,4 @@
-## Concept matching app
+## Concept 
 
 Vindt je perfecte match om gezamenlijk bordspellen mee te spelen.
 Ervaar je wel eens het moment dat je enorm veel zin hebt om een (langdurig) bordspel te spelen, maar er niemand beschikbaar is om mee te spelen?
