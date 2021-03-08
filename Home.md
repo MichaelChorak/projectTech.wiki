@@ -1,4 +1,4 @@
- ![Players connect banner](https://github.com/MichaelChorak/projectTech/blob/main/images/banner.png)
+ ![Players connect banner](https://github.com/MichaelChorak/projectTech/blob/main/public/images/banner.png)
 
 _Players connection_ is een applicatie waar mensen hen ideale partner kunnen vinden om een bordspel mee te spelen.
 Ik bouw hier voor een filtersysteem waardoor mensen gemakkelijker de perfecte match zullen vinden.
