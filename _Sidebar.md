@@ -14,7 +14,7 @@
 **:thought_balloon: Project concept**
 * [Concept](https://github.com/MichaelChorak/projectTech/wiki/Concept-Matching-App)
 * [Job Stories](https://github.com/MichaelChorak/projectTech/wiki/Job-stories)
-* [Requirements List](https://github.com/MichaelChorak/projectTech/wiki/Job-stories)
+* [Requirements List](https://github.com/MichaelChorak/projectTech/wiki/Requirements-list)
 * [Wireframes](https://github.com/MichaelChorak/projectTech/wiki/Job-stories)
 
 
