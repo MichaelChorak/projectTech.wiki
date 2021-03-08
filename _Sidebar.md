@@ -8,7 +8,8 @@
 * [Progressive Enhancement](https://github.com/MichaelChorak/projectTech/wiki/Progressive-enchancement)
 
 **:hammer: Development Tools**
-
+* [GIT](https://github.com/MichaelChorak/projectTech/wiki/Linters-&-Formatters)
+* [CLI](https://github.com/MichaelChorak/projectTech/wiki/Linters-&-Formatters)
 * [Linters & Formatters](https://github.com/MichaelChorak/projectTech/wiki/Linters-&-Formatters)
 
 **:thought_balloon: Project concept**
