@@ -1,4 +1,4 @@
- ![Players connect bannert](https://github.com/MichaelChorak/projectTech/blob/main/images/projectTechBanner.jpg)
+ ![Players connect banner](https://github.com/MichaelChorak/projectTech/blob/main/images/banner.png)
 
 _Players connection_ is een applicatie waar mensen hen ideale partner kunnen vinden om een bordspel mee te spelen.
 Ik bouw hier voor een filtersysteem waardoor mensen gemakkelijker de perfecte match zullen vinden.
@@ -33,7 +33,7 @@ With Github it's very to install these files to your computer. I will show you t
 
 ## Features
 
-- [ ] Add your information to a database to be found for other users
+- [x] Add your information to a database to be found for other users
 - [ ] Use the filter system to find certain users
 
 ## Licenses
