@@ -17,4 +17,7 @@ De interface die JavaScript om HTTP requests te maken heet Fetch, hiermee kan je
 > In een form heb je een __action__ attribuut. Dit attribuut bepaalt naar waar de gegevens worden verstuurd:
 
 `<form action="http://foo.com">`
+Zoals u kunt zien wordt de informatie naar "http://foo.com" verstuurd.
+
+
 
