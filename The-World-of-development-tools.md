@@ -21,8 +21,3 @@ Maar niet alleen de kleur van je text editor kan veranderen, je kan bijvoorbeeld
 * Themes - Verander de look & feel van je editor
 * Updates - Hier kan je kijken of je packages updates nodig hebben of dat ze al latest version zijn.
 * Install - Zoek naar nieuwe packages.
-
-
-### Text editor extensions
-
-### CLI's and configuration
