@@ -12,6 +12,17 @@ Maar niet alleen de kleur van je text editor kan veranderen, je kan bijvoorbeeld
 
 ![Atom settings](https://github.com/MichaelChorak/projectTech/blob/main/public/images/settings.PNG)
 
+> De kopstukjes zeggen al genoeg, maar om een kleine inbreng te geven moet je aan de volgende settings denken:
+
+* Editor - Font size, font family, default sizes, line height etc.
+* System - Systeem integraties
+* Keybindings - Alle shortcuts, deze kun je aanpassen naar je eigen wensen.
+* Packages - Dit kun je zien als Add-ons die je programmeer leven een stuk makkelijker kunnen maken (Hier staan je geïnstalleerde packages)
+* Themes - Verander de look & feel van je editor
+* Updates - Hier kan je kijken of je packages updates nodig hebben of dat ze al latest version zijn.
+* Install - Zoek naar nieuwe packages.
+
+
 ### Text editor extensions
 
 ### CLI's and configuration
