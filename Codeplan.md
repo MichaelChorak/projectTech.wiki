@@ -9,3 +9,7 @@
 Mijn plan is om een mobile-first applicatie te developen wat duidelijk moet aanvoelen als een applicatie waar je informatie verstuurd, zoekt en opvraagt.
 
 ![Landingspagina](https://github.com/MichaelChorak/projectTech/blob/main/public/images/app-landing.PNG)
+
+## JavaScript
+
+Javascript wil ik gebruiken om de gebruikers totaalervaring te verbeteren.  Denk aan animaties/states. 
