@@ -40,4 +40,6 @@ testScope();           // output: I'm local
 console.log(test);     // output: I'm global
 ```
 
-> Code by: https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/#:~:text=JavaScript%20has%20two%20scopes%20%E2%80%93%20global,function%20and%20any%20nested%20functions.
+### Bron
+
+* [Local en Global Scopes](https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/#:~:text=JavaScript%20has%20two%20scopes%20%E2%80%93%20global,function%20and%20any%20nested%20functions.)
