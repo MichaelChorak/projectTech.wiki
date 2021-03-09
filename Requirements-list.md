@@ -1,4 +1,4 @@
-# Requirements list Matching App
+# Requirements list Matching App - Developers side
 
 ### Connections
 - [x] MongoDB account aanmaken
@@ -9,10 +9,22 @@
 ### Functies
 - [x] Formulier maken met POST waarin de data wordt verstuurd naar de DB
 - [x] Query's runnen en deze sorteren om vervolgens te laten zien op pagina's.
-- [ ] Zoek formulier op basis van gebruiker gegevens en deze vervolgens laten zien
+- [x] Zoek formulier op basis van gebruiker gegevens en deze vervolgens laten zien
 
 ### Structuur
 - [ ] Modules maken van stukjes code en deze importeren om bestanden vervolgens te kunnen scheiden en zo overzicht creëren
 
 ### Uiterlijk
 - [ ] HTML/CSS zodanig stylen dan voor een goede look & feel
+
+
+# Requirements list Matching App - User side
+
+### Gegevens
+- [x] Gegevens kunnen invoeren
+- [x] Kunnen filteren op tenminste locatie en soort bordspel
+- [ ] Gegevens kunnen inzien van de match
+
+### Algemeen
+- [x] Alle gebruikers bekijken
+- [ ] Gegevens wijzigen
