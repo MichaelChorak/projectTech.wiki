@@ -39,7 +39,11 @@ Zoals u kunt zien wordt de informatie naar "http://foo.com" verstuurd.
 </form>
 ```
 
-## Eeneje
+Het bovenstaande stukje code met de methode GET zou het bovenstaande in een url plakken met de waardes: Hi & Mom. 
+Say heeft de waarde: "Hi" meegekregen en to heeft de waarde "mom" meegekregen.
 
+## POST methode
+
+> De POST methode werkt net iets anders. POST gebruik je eerder om informatie op te vragen aan de server en je kan informatie aanvragen van wat aan de waardes zijn gekoppeld. Dus bijvoorbeeld; POST een provincie en geef mij alle gebruikers terug die in die provincie wonen. Dit kan je eventueel laten terugkeren als object en gebruiken. 
 
 
