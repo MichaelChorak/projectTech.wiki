@@ -24,7 +24,7 @@ Zoals u kunt zien wordt de informatie naar "http://foo.com" verstuurd.
 
 > Dit attribuut bepaalt hoe de gegevens worden verzonden. Het HTTP protocol voorziet diverse methoden om een verzoek op te stellen. De twee meest gebruikte methoden zijn de GET en de POST methoden.
 
-```<form action="http://foo.com" method="get">
+`<form action="http://foo.com" method="get">
   <div>
     <label for="say">What greeting do you want to say?</label>
     <input name="say" id="say" value="Hi">
@@ -36,7 +36,7 @@ Zoals u kunt zien wordt de informatie naar "http://foo.com" verstuurd.
   <div>
     <button>Send my greetings</button>
   </div>
-</form>    
+</form>`  
 
 Hety b
 
