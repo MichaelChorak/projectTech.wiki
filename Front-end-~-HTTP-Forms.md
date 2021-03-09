@@ -12,6 +12,8 @@ Dit wordt vaak toegepast in forms, deze kunnen door de gebruiker ingevuld worden
 De interface die JavaScript om HTTP requests te maken heet Fetch, hiermee kan je data/responses halen van objecten, zoals status codes en headers.
 
 
-# Overzicht
+# Waar gaan de gegevens naar toe?
 
-> Waar gaan de gegevens naar toe?
+> In een form heb je een __action__ attribuut. Dit attribuut bepaalt naar waar de gegevens worden verstuurd:
+`<form action="http://foo.com">`
+
