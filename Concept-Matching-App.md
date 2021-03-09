@@ -1,5 +1,15 @@
-## Concept 
+# Players connection
 
-Vindt je perfecte match om gezamenlijk bordspellen mee te spelen.
-Ervaar je wel eens het moment dat je enorm veel zin hebt om een (langdurig) bordspel te spelen, maar er niemand beschikbaar is om mee te spelen?
-Registreer op __Players Connect__ en vindt DE match om mee af te spreken voor een paar rondes van je favoriete bordspelletjes. 
+> In een notendop: Voeg gegevens toe, Zie alle gebruikers en ga op zoek naar andere gebruikers
+
+Met **Players connection** wordt het zoeken naar andere personen die ook graag bordspellen spelen een gemak.
+
+## Features van Players Connection
+
+[x] Voeg informatie toe en beland in de database
+[x] Zoek andere gebruikers op basis van locatie en soort bordspel
+[x] Zie alle gebruikers in een tabel
+
+Met Players connect vindt je binnen een handomdraai een match.
+
+
