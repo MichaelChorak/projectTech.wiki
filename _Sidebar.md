@@ -11,6 +11,7 @@
 * [GIT](https://github.com/MichaelChorak/projectTech/wiki/Git)
 * [CLI](https://github.com/MichaelChorak/projectTech/wiki/Command-line-interfaces)
 * [Linters & Formatters](https://github.com/MichaelChorak/projectTech/wiki/Linters-&-Formatters)
+* [World of development tools](https://github.com/MichaelChorak/projectTech/wiki/The-World-of-development-tools)
 
 **:thought_balloon: Project concept**
 * [Concept](https://github.com/MichaelChorak/projectTech/wiki/Concept-Matching-App)
