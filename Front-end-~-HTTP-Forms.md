@@ -36,7 +36,7 @@ Zoals u kunt zien wordt de informatie naar "http://foo.com" verstuurd.
   <div>
     <button>Send my greetings</button>
   </div>
-</form>`
+</form>
 
 Hety b
 
