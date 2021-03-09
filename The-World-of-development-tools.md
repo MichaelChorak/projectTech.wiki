@@ -3,7 +3,9 @@
 
 Maar niet alleen de kleur van je text editor kan veranderen, je kan bijvoorbeeld ook syntax highlighting customizen naar voorkeur. Dit maakt je code ook een stuk makkelijker om te lezen.
 ![Light theme settings](https://github.com/MichaelChorak/projectTech/blob/main/public/images/themesSettingsLight.PNG)
-![Light theme settings](https://github.com/MichaelChorak/projectTech/blob/main/public/images/themesSettingsLight.PNG)
+![Dark theme settings](https://github.com/MichaelChorak/projectTech/blob/main/public/images/themesSettings.PNG)
+![Light Syntax](https://github.com/MichaelChorak/projectTech/blob/main/public/images/syntaxLight.PNG)
+![Dark Syntax](https://github.com/MichaelChorak/projectTech/blob/main/public/images/syntaxDark.PNG)
 
 ### Text editor settings
 
