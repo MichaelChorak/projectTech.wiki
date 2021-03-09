@@ -28,7 +28,7 @@ Event objects
     if (event.button == 2) event.stopPropagation();
   });
 </script>
-
+bron: https://eloquentjavascript.net/15_event.html
 ```
 
 Event handlers krijgen een argument mee. De Event Object. Dit is een object die extra informatie meekrijgt over het event zelf. De informatie die opgeslagen is in een object verschilt per event. Het bevat in ieder geval wel altijd een string die het event definieert. 
