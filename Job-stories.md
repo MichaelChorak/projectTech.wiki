@@ -12,3 +12,10 @@ Wanneer ik op de app naar een match aan het zoeken ben zou ik graag willen kunne
 
 Job story 5:
 Wanneer ik op de app zit en een match hebt gevonden zou ik ook graag de mogelijkheid hebben om personen te verwijderen/blokkeren voor mijn veiligheid.
+
+## Gekozen Jobstory
+
+Job story nummer 4.
+
+We gaan ons focussen op het plaatsen van data, weergeven en filteren van deze data.
+Dat wordt de main feature voor mijn matching applicatie.
