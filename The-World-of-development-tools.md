@@ -8,6 +8,9 @@ Maar niet alleen de kleur van je text editor kan veranderen, je kan bijvoorbeeld
 ![Dark Syntax](https://github.com/MichaelChorak/projectTech/blob/main/public/images/syntaxDark.PNG)
 
 ### Text editor settings
+> Vele Text editors bevatten heel erg veel settings. Voor nieuwe developers eigenlijk teveel om het direct allemaal te snappen.
+
+![Atom settings](https://github.com/MichaelChorak/projectTech/blob/main/public/images/settings.PNG)
 
 ### Text editor extensions
 
