@@ -15,6 +15,8 @@ Je kan een handler meegeven aan de attributen als je er een ‘on’ voor zet, d
 Event objects
 
 
+Event handlers krijgen een argument mee. De Event Object. Dit is een object die extra informatie meekrijgt over het event zelf. De informatie die opgeslagen is in een object verschilt per event. Het bevat in ieder geval wel altijd een string die het event definieert. 
+
 ```
 <p>A paragraph with a <button>button</button>.</p>
 <script>
@@ -31,4 +33,6 @@ Event objects
 bron: https://eloquentjavascript.net/15_event.html
 ```
 
-Event handlers krijgen een argument mee. De Event Object. Dit is een object die extra informatie meekrijgt over het event zelf. De informatie die opgeslagen is in een object verschilt per event. Het bevat in ieder geval wel altijd een string die het event definieert. 
+> Om een event toe te passen aan een DOM element moet je eerst het element selecteren met een __QuerySelector__. Vervolgens gooi je op deze elementen een  __addEventListener__ en dit kan één van de bovenstaande events zijn. Vervolgens geef je aan wat er moet gebeuren als de **event** wordt gevuurd.
+
+
