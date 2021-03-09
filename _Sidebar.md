@@ -9,7 +9,7 @@
 
 **:hammer: Development Tools**
 * [GIT](https://github.com/MichaelChorak/projectTech/wiki/Git)
-* [CLI](https://github.com/MichaelChorak/projectTech/wiki/Linters-&-Formatters)
+* [CLI](https://github.com/MichaelChorak/projectTech/wiki/Command-line-interfaces)
 * [Linters & Formatters](https://github.com/MichaelChorak/projectTech/wiki/Linters-&-Formatters)
 
 **:thought_balloon: Project concept**
