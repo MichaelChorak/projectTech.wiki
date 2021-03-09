@@ -13,4 +13,22 @@ Om een kleine impressie te geven van de mogelijkheden, er zijn er nog veel meer 
 Je kan een handler meegeven aan de attributen als je er een ‘on’ voor zet, dus bijvoorbeeld:
 <button onclick="myFunction()">Click me</button>   Hier geef je de event al direct mee in de tag zelf in plaats van een aparte file.
 Event objects
+
+
+```
+<p>A paragraph with a <button>button</button>.</p>
+<script>
+  let para = document.querySelector("p");
+  let button = document.querySelector("button");
+  para.addEventListener("mousedown", () => {
+    console.log("Handler for paragraph.");
+  });
+  button.addEventListener("mousedown", event => {
+    console.log("Handler for button.");
+    if (event.button == 2) event.stopPropagation();
+  });
+</script>
+
+```
+
 Event handlers krijgen een argument mee. De Event Object. Dit is een object die extra informatie meekrijgt over het event zelf. De informatie die opgeslagen is in een object verschilt per event. Het bevat in ieder geval wel altijd een string die het event definieert. 
