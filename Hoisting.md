@@ -13,6 +13,9 @@ demo.innerHTML = x;
 var x; //hier declareren we het pas, maar hij is wel al gebruikt binnen onze scope
 ```
  
+### Bronnen
 
+* [W3schools Javascript Hoisting](https://www.w3schools.com/js/js_hoisting.asp)
+* [MDN Web docs Hoisting](https://developer.mozilla.org/nl/docs/Glossary/Hoisting)
 
 
