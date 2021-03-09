@@ -11,4 +11,6 @@ Met progressive enhancement laat je de content pas zien als de gebruiker hier op
 
 ![Progressive enchancement](https://github.com/MichaelChorak/projectTech/blob/main/public/images/progressiveEnchancement.PNG)
 
+> Ook wordt het gebruikt om de totaalverbetering te verbeteren voor de gebruiker. Een leuke analogy vind ik de roltrap. De roltrap werkt sowieso als trap, maar als hij aanstaat versnelt het proces en dit vinden de gebruikers fijn, maar ook als de roltrap uit staat heb je de mogelijkheid om alsnog naar beneden of naar boven te gaan.
+
 https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
