@@ -10,3 +10,8 @@ Dit wordt vaak toegepast in forms, deze kunnen door de gebruiker ingevuld worden
 ### Fetch
 
 De interface die JavaScript om HTTP requests te maken heet Fetch, hiermee kan je data/responses halen van objecten, zoals status codes en headers.
+
+
+# Overzicht
+
+> Waar gaan de gegevens naar toe?
