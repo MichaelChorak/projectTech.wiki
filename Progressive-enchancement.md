@@ -9,4 +9,6 @@ Met progressive enhancement kun je de focus leggen op content wat je in delen he
 Bijvoorbeeld als een gebruiker een form invult en bij een vraag komt die vervolgd wordt met meer informatie bij een specifieke optie. 
 Met progressive enhancement laat je de content pas zien als de gebruiker hier op klikt en anders laat je het weg. Dit is de kern van progressive enhancement.
 
+![Progressive enchancement](https://github.com/MichaelChorak/projectTech/blob/main/public/images/progressiveEnchancement.PNG)
+
 https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
