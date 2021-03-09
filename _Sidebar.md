@@ -23,3 +23,4 @@
 **:sparkler: Front-end**
 * [Codeplan](https://github.com/MichaelChorak/projectTech/wiki/Codeplan)
 * [Scopes](https://github.com/MichaelChorak/projectTech/wiki/Javascript-and-Scopes)
+* [Hoisting](https://github.com/MichaelChorak/projectTech/wiki/Hoisting)
