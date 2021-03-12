@@ -24,8 +24,6 @@
 - [x] Gegevens kunnen invoeren
 - [x] Kunnen filteren op tenminste locatie en soort bordspel
 - [x] Extra info zien van de match
-- [ ] Gegevens kunnen inzien van de match
 
 ### Algemeen
 - [x] Alle gebruikers bekijken
-- [ ] Gegevens wijzigen
