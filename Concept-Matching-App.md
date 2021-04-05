@@ -12,10 +12,11 @@ bordspellen kunnen erg langdradig zijn en verschillen enorm qua categorie. Dus h
 Spelers kunnen informatie toevoegen, deze informatie komt terecht in een spelers lijst. Andere fanatieken spelers kunnen zoeken op basis van deze informatie en zo kom jij terecht in hun zoekresultaten.
 
 ## Features van Players Connection
+- [x] Voeg gegevens toe, geef op welke categorie je leuk vindt en waar je woont. Zo kun je gevonden worden door andere spelers.
+- [x] Filter op locatie en soort boordspel, vind mensen die overeen komen met jou zoektermen en game!
+- [x] Bekijk de match, zie waar ze wonen, waar ze geintresseerd in zijn en waar ze vandaan komen.
+- [x] Bekijk alle gebruikers die ooit een account hebben toegevoegd om een boordspel te spelen met andere spelers
 
-- [x] Voeg informatie toe en beland in de database
-- [x] Zoek andere gebruikers op basis van locatie en soort bordspel
-- [x] Zie alle gebruikers in een tabel
 
 Met Players connect vindt je binnen een handomdraai een match.
 
