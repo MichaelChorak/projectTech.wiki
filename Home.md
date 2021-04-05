@@ -15,10 +15,12 @@ Ik bouw hier voor een filtersysteem waardoor mensen gemakkelijker de perfecte ma
 
 ---
 
-## Core of concept
-The core concept of *Players Connection* exists out of a certain UX design made in HTML/CSS/JS where u can add information about you to let other uses fill out the search forms and find specific users. 
+## Concept
 
-So basically it's a filter system.
+### Find your gaming buddy!
+
+__Players Connect__ is an application where u can find a person to play boardgames with you. You can add your information, such like: name, adress, age, location and which category boardgames u like to play. After u registered to __Players Connect__ u can search for other players, just choose which category u would like to play, where they from and find your partner to beat!
+
 
 ---
 
