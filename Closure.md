@@ -29,3 +29,11 @@ function gebruikClosure2(){
 }
 ```
 De 2 bovenstaande functies hebben nu hun eigen versie van variable a. 
+
+
+
+# Gebruikte bronnen:
+
+*[Closures in Javascript Wiki](https://nl.wikipedia.org/wiki/Closure) 
+*[MDN Closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)
+*[Learn closure in 7 minutes](https://www.youtube.com/watch?v=3a0I8ICR1Vg)
