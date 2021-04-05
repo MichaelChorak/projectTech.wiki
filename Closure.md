@@ -28,7 +28,7 @@ function gebruikClosure2(){
  const x = closure1(12); // 12 + 9 maakt 21
 }
 ```
-De 2 bovenstaande functies hebben nu hun eigen versie van variable a. 
+De 2 bovenstaande functies hebben nu hun eigen versie van variable a. Die buiten de functie al gedeclareerd zijn.
 
 
 
