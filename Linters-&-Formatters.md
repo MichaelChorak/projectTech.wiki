@@ -66,5 +66,45 @@ Nadelen van ESLint
 * Enkele configuratie benodig.
 * Iets slomer dan het gemiddelde.
 
+# Conclusie
+ESLint is de beste huidige linter in mijn ogen. Het gemak, de configuratie en de ondersteuning maakt het voor mij de beste keuze.
+
+
 # Formatters
 Veel code editors bieden formatters aan en hiermee zorg je ervoor dat je een consistente opbouw hebt van je code. Het let tevens ook op onnodige tekens en verwijderd deze. Zodoende wordt het een stuk strakker en is je code een stuk schoner & overzichtelijker. Ik gebruik Atom en hier heb je een package genaamd atom-beautify. Deze kan je installeren en dan activeren op welke pagina je wilt en haalt hiermee overbodige tekens weg. 
+
+Het zelfde als Linters kan je meegeven hoe jij wilt waar de beautifyer op let.
+
+```json
+{
+  "html": {
+    "brace_style": "collapse",
+    "indent_char": " ",
+    "indent_scripts": "normal",
+    "indent_size": 6,
+    "max_preserve_newlines": 1,
+    "preserve_newlines": true,
+    "unformatted": ["a", "sub", "sup", "b", "i", "u"],
+    "wrap_line_length": 0
+  },
+  "css": {
+    "indent_char": " ",
+    "indent_size": 4
+  },
+  "js": {
+    "indent_size": 2,
+    "indent_char": " ",
+    "indent_level": 0,
+    "indent_with_tabs": false,
+    "preserve_newlines": true,
+    "max_preserve_newlines": 2,
+    "jslint_happy": true
+  },
+  "sql": {
+    "indent_size": 4,
+    "indent_char": " ",
+    "indent_level": 0,
+    "indent_with_tabs": false
+  }
+}
+```
