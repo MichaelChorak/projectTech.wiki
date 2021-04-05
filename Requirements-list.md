@@ -21,9 +21,9 @@
 # Requirements list Matching App - User side
 
 ### Gegevens
-- [x] Gegevens kunnen invoeren
-- [x] Kunnen filteren op tenminste locatie en soort bordspel
-- [x] Extra info zien van de match
+- [x] Voeg gegevens toe, geef op welke categorie je leuk vindt en waar je woont. Zo kun je gevonden worden door andere spelers.
+- [x] Filter op locatie en soort boordspel, vind mensen die overeen komen met jou zoektermen en game!
+- [x] Bekijk de match, zie waar ze wonen, waar ze geintresseerd in zijn en waar ze vandaan komen.
 
 ### Algemeen
-- [x] Alle gebruikers bekijken
+- [x] Bekijk alle gebruikers die ooit een account hebben toegevoegd om een boordspel te spelen met andere spelers
