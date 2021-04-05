@@ -33,8 +33,10 @@ With Github it's very to install these files to your computer. I will show you t
 
 ## Features
 
-- [x] Add your information to a database to be found for other users
-- [ ] Use the filter system to find certain users
+- [x] Add your information to the list, tell people in what games you are interested and where u live and be found!
+- [x] Search for other players all over the Netherlands, search by category boardgames and location.
+- [x] Lookup all current players in the players list, see who are playing!
+
 
 ## Licenses
 
