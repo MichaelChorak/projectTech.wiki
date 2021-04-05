@@ -33,10 +33,10 @@ Wat zijn de voordelen?
 - [x] JSLint komt geconfigureerd binnen en is gelijk te gebruiken.
 
 Nadelen van JSLint
-- * heeft geen configuratiebestand. Je kan geen eigen settings toepassen
-- * Je kan geen custom rules toepassen
-- * Ongedocumenteerde features
-- * Lastig te zien welke rule, welke error veroorzaakt.
+ * heeft geen configuratiebestand. Je kan geen eigen settings toepassen
+ * Je kan geen custom rules toepassen
+ * Ongedocumenteerde features
+ * Lastig te zien welke rule, welke error veroorzaakt.
 
 ### JSHINT
 JSHint is een versie van JSLint die je meer kan configureren. Je kan elke rule configureren en plaatsen in een config file.
@@ -63,8 +63,8 @@ Wat zijn de voordelen?
 - [x] Best ES6 ondersteuning. 
 
 Nadelen van ESLint
-- * Enkele configuratie benodig.
-- * Iets slomer dan het gemiddelde.
+* Enkele configuratie benodig.
+* Iets slomer dan het gemiddelde.
 
 # Formatters
 Veel code editors bieden formatters aan en hiermee zorg je ervoor dat je een consistente opbouw hebt van je code. Het let tevens ook op onnodige tekens en verwijderd deze. Zodoende wordt het een stuk strakker en is je code een stuk schoner & overzichtelijker. Ik gebruik Atom en hier heb je een package genaamd atom-beautify. Deze kan je installeren en dan activeren op welke pagina je wilt en haalt hiermee overbodige tekens weg. 
