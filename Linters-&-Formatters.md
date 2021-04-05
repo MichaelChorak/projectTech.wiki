@@ -1,6 +1,30 @@
-## Linting with ESLint
+## Linters
+Linters worden gebruikt om source codes te analyseren om zo programmeer errors, bugs en constructies te verbeteren.
+Het is een tool die jouw code scant en zo issues vindt of inconsistente code. Je kan instellingen meegeven aan linters en hij zal deze instellingen toepassen over jouw code en zorgt zo voor consistente code.
+Hier een voorbeeld:
 
-ESLint is een handige developers tool dat gebruikt kan worden om Javascript errors te ontdekken in je code zonder de code te execute. Vaak wordt het als devDependency geïnstalleerd. Je moet je linter configureren en vertellen welke frameworks etc. voor je project gebruikt, zo dat de linter weet waar het naar moet kijken. Je kan daarna 'rules' meegeven om te vertellen waar hij zoal op moet letten. Denk bijvoorbeeld aan ; aan einde van zinnen, geïmporteerde bestanden die niet worden gebruikt. Dit zorgt voor een schonere en overzichtelijker code. 
+```json
+{
+    "env": {
+        "browser": true,
+        "commonjs": true,
+        "es2021": true
+    },
+    "extends": "eslint:recommended",
+    "parserOptions": {
+        "ecmaVersion": 12
+    },
+    "rules": {
+        "semi": ["error", "always"],
+        "quotes": ["error", "double"],
+        "camelcase": ["error", { "properties": "always" }],
+        "block-spacing": ["error", "always"],
+        "comma-spacing": ["error", { "before": false, "after": true }],
+        "no-mixed-spaces-and-tabs": ["error", "smart-tabs"]
+    }
+}
+```
+
 
 
 
