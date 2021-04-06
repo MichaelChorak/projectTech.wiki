@@ -1,7 +1,6 @@
  ![Players connect banner](https://github.com/MichaelChorak/projectTech/blob/main/public/images/banner.png)
 
-_Players connection_ is een applicatie waar mensen hen ideale partner kunnen vinden om een bordspel mee te spelen.
-Ik bouw hier voor een filtersysteem waardoor mensen gemakkelijker de perfecte match zullen vinden.
+_Players connection_ is an application where u can register your information, tell them what boardgames u like to play and where you live. When u succesfully added your information, you can search for other players based on their interests. Match up with them, meet up & and play those boardgames!
 
 ---
 
