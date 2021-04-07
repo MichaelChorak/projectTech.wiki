@@ -5,7 +5,7 @@
 * [Handling Events](https://github.com/MichaelChorak/projectTech/wiki/Front-end-~-Handling-events)
 * [Javascript And The Browser](https://github.com/MichaelChorak/projectTech/wiki/Front-end-~-Javascript-and-the-browser)
 * [Document Object Model](https://github.com/MichaelChorak/projectTech/wiki/Front-end-~-The-Document-Object-Model)
-* [Progressive Enhancement](https://github.com/MichaelChorak/projectTech/wiki/Progressive-enchancement)
+
 
 **:hammer: Development Tools**
 * [GIT](https://github.com/MichaelChorak/projectTech/wiki/Git)
