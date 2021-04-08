@@ -1,9 +1,3 @@
-
-## Keywords
-
-* Execution Context
-* Lexical Environments/Scope
-
 #### Goed om te weten
 Zodra je je programma(script) start wordt er automatisch direct een JavaScript object gemaakt met een top-level omgeving genaamd Global Scope. Functies en variabelen krijgen hun eigen scope zodra je ze tussen {} zet.
 
@@ -33,3 +27,9 @@ const dierObject = {
 dierObject.praten()
 ```
 Zodra je een functie aanroept met een :, dan refereert 'this' naar het gene wat aan de linker kant van de ':' staat. In dit geval dus 'praten'.
+
+'this' wordt dus gebruikt om het object te definiëren die te maken heeft met de huidige functie waar het in wordt gebruikt.  
+
+#### Bronnen
+
+* [Medium](Cunningham, L. (2020, 12 november). Understanding Context in JS - The Startup. Medium. https://medium.com/swlh/understanding-context-in-js-eceb5ef1fa75)
