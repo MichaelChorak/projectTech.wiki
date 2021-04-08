@@ -26,5 +26,5 @@
 * [Scopes](https://github.com/MichaelChorak/projectTech/wiki/Javascript-and-Scopes)
 * [Hoisting](https://github.com/MichaelChorak/projectTech/wiki/Hoisting)
 * [Closure](https://github.com/MichaelChorak/projectTech/wiki/Closure)
-* [Progressive Enhancement](https://github.com/MichaelChorak/projectTech/wiki/Progressive-enchancement)
+* [Progressive Enhancement](https://github.com/MichaelChorak/projectTech/wiki/Progressive-enhancement)
 * [Context](https://github.com/MichaelChorak/projectTech/wiki/Context)
