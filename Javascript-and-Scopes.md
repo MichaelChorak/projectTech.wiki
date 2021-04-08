@@ -6,7 +6,7 @@ JavaScript heeft 2 scopes; **GLOBAL** en **LOCAL** scopes.
 Een variable die gedeclareerd wordt buiten de functie wordt gezien als een globale scope en deze is overal toegankelijk. 
 Elke functie heeft zijn eigen scope, dus als je in een bepaalde functie een variabele zou declareren dat zou betekenen dat het een __Local__ scope variabel is. 
 
-```
+```javascript
 var locales = {
   europe: function() {          // The Europe continent's local scope
     var myFriend = "Monique";
@@ -26,7 +26,7 @@ var locales = {
 locales.europe();
 ```
 
-```
+```javascript
 var test = "I'm global";
 
 function testScope() {
