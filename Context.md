@@ -1,17 +1,34 @@
-## Wat is context?
 
-Context is gerelateerd aan objecten. Het refereert naar het object die aan een functie toebehoort. Een keyword in dit verhaal is 'this'. 'This' verwijst naar het object in een bepaalde functie. Het behoort dus in de zelfde scope. 
+## Keywords
 
-Wanneer je bijvoorbeeld een object in een functie laat kan je dit object als 'this' benoemen.
+* Execution Context
+* Lexical Environments/Scope
 
-```Javascript
-const coffee = {
-  strong: true,
-  info: function() {
-    console.log(`The coffee is ${this.strong ? '' : 'not '}strong`)
-  },
+#### Goed om te weten
+Zodra je je programma(script) start wordt er automatisch direct een JavaScript object gemaakt met een top-level omgeving genaamd Global Scope. Functies en variabelen krijgen hun eigen scope zodra je ze tussen {} zet.
+
+```javascript
+//global Scope
+
+function mijnScope() {
+//eigen scope
+ const getal =  10;
 }
-
-coffee.info() // The coffee is strong
 ```
-Je kan elke functie binden aan elke context
+
+### Context in JavaScript
+
+'this' refereert naar het object dat de huidige functies aanroept.
+Dit kan lastig zijn, maar om het makkelijker te maken is het handig om te onthouden in welke scope je werkt, zodat je weet met welke objecten je werkt. 
+
+```javascript
+//voorbeeld
+const dierObject = {
+ geluid: 'Miauw'
+ praten: function(){
+  console.log(this.geluid)
+  }
+ }  
+//log Miauw
+dierObject.praten()
+```
