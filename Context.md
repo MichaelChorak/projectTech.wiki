@@ -32,3 +32,4 @@ const dierObject = {
 //log Miauw
 dierObject.praten()
 ```
+Zodra je een functie aanroept met een :, dan refereert 'this' naar het gene wat aan de linker kant van de ':' staat. In dit geval dus 'praten'.
