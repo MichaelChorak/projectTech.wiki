@@ -4,7 +4,7 @@ Progressive enchancement is een techniek waar als eerst de focus wordt gelegd op
 
 Als laatst ga je je focussen op enhancing the experience. Nu ga je allemaal fancy shit toevoegen etc als de browser het ondersteund ~ R.Spier.
 
-![Progressive enchancement voorbeeld] (https://github.com/MichaelChorak/projectTech/blob/main/public/images/peVoorbeeld.jpg)
+![Progressive enchancement voorbeeld](https://github.com/MichaelChorak/projectTech/blob/main/public/images/peVoorbeeld.jpg)
 
 Op de bovenstaande afbeelding kan je goed zien hoe het proces er uit ziet.
 
