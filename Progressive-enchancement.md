@@ -24,3 +24,9 @@ Nu heb ik mijn JavaScript weer enabled en zie ik dat er een knopje tevoorschijn 
 Dus met Progressive Enchancement zorg je ervoor dat de website/app blijft werken in de core, ook al gaat dat ten koste van fancy shit.
 
 Mocht de browser of device het wel ondersteunen, dan kan je er voor zorgen dan de gebruiker zich in een walhalla bevindt. 
+
+
+## Bronnen
+
+* Progressive enhancement. (z.d.). [Foto]. Looah. http://www.looah.com/images/article/202/1202_o.jpg
+* De rest van de lessen en het zelf toepassen van PE
