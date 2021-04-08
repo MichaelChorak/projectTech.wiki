@@ -1,14 +1,14 @@
-# Progressive enchancement
+# Progressive enhancement
 
 Progressive enchancement is een techniek waar als eerst de focus wordt gelegd op de content, die moet beschikbaar zijn voor iedereen. Maakt niet uit welke browser of device de gebruiker gebruikt, de main content moet beschikbaar zijn. Daarna ga je je focussen op de styling, dus denk aan CSS. Hierdoor verbeter je het uiterlijk en maakt het een stuk prettiger voor de gebruiker. 
 
 Als laatst ga je je focussen op enhancing the experience. Nu ga je allemaal fancy shit toevoegen etc als de browser het ondersteund ~ R.Spier.
 
-![Progressive enchancement voorbeeld](https://github.com/MichaelChorak/projectTech/blob/main/public/images/peVoorbeeld.jpg)
+![Progressive enhancement voorbeeld](https://github.com/MichaelChorak/projectTech/blob/main/public/images/peVoorbeeld.jpg)
 
 Op de bovenstaande afbeelding kan je goed zien hoe het proces er uit ziet.
 
-Voorbeeld Progressive enchancement:
+Voorbeeld Progressive enhancement:
 
 Hier gebruik ik een browser die geen JavaScript ondersteund:
 
@@ -21,7 +21,7 @@ Nu heb ik mijn JavaScript weer enabled en zie ik dat er een knopje tevoorschijn 
 ![Wel JavaScript](https://github.com/MichaelChorak/projectTech/blob/main/public/images/welPE.PNG)
 
 
-Dus met Progressive Enchancement zorg je ervoor dat de website/app blijft werken in de core, ook al gaat dat ten koste van fancy shit.
+Dus met Progressive enhancement zorg je ervoor dat de website/app blijft werken in de core, ook al gaat dat ten koste van fancy shit.
 
 Mocht de browser of device het wel ondersteunen, dan kan je er voor zorgen dan de gebruiker zich in een walhalla bevindt. 
 
